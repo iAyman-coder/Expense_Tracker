@@ -1,0 +1,4 @@
+"installed third-party librarys"
+pip install tabulate
+pip install matplotlib
+pip install pandas
